@@ -181,14 +181,16 @@ pycparser==2.22
 pyflakes==3.2.0
     # via flake8
 pygments==2.19.1
-    # via sphinx
+    # via
+    #   pytest
+    #   sphinx
 pyopenssl==26.0.0
     # via urllib3
 pyrsistent==0.20.0
     # via jsonschema
 pysocks==1.7.1
     # via urllib3
-pytest==8.3.5
+pytest==9.0.3
     # via
     #   -r requirements_cove_dev.in
     #   pytest-cov
