@@ -108,7 +108,7 @@ rangedict==0.1.7
     # via
     #   -r requirements_cove.in
     #   lib360dataquality
-requests==2.32.3
+requests==2.33.0
     # via
     #   -r requirements_cove.in
     #   libcove
