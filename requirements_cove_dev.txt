@@ -180,10 +180,8 @@ pycparser==2.22
     # via cffi
 pyflakes==3.2.0
     # via flake8
-pygments==2.19.1
-    # via
-    #   pytest
-    #   sphinx
+pygments==2.20.0
+    # via sphinx
 pyopenssl==26.0.0
     # via urllib3
 pyrsistent==0.20.0
