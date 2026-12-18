@@ -20,6 +20,7 @@ cached-property==2.0.1
     # via -r requirements_cove.in
 certifi==2026.10.19
     # via
+    #   -r requirements_cove.in
     #   requests
     #   sentry-sdk
 cffi==1.17.1
@@ -107,7 +108,7 @@ rangedict==0.1.7
     # via
     #   -r requirements_cove.in
     #   lib360dataquality
-requests==2.32.3
+requests==2.33.0
     # via
     #   -r requirements_cove.in
     #   libcove
