@@ -136,8 +136,9 @@ strict-rfc3339==0.7
     # via -r requirements_cove.in
 transaction==5.0
     # via zodb
-urllib3==2.3.0
+urllib3==2.8.1
     # via
+    #   -r requirements_cove.in
     #   requests
     #   sentry-sdk
 webencodings==0.5.1

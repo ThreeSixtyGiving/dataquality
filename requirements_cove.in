@@ -6,6 +6,7 @@ libcoveweb==0.31.2
 django-bootstrap3
 django-debug-toolbar
 requests
+urllib3>=2.6.3
 cached-property
 dealer
 django-environ

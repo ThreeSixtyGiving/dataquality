@@ -8,9 +8,9 @@ pytest-cov
 pytest-localserver
 pytest-xdist
 coveralls
-selenium<4.3.0
+selenium
+cryptography>=50.0.0
 django-selenium-login
-transifex-client
 libsass
 Sphinx
 recommonmark
